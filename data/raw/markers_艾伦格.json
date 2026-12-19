@@ -1,0 +1,2852 @@
+﻿[
+    {
+        "id":  "e2192667-d860-4a15-8835-75b6c99d0ac4",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           18.4130859375,
+                                           43.43994140625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-08T04:19:53.532585+00:00",
+        "updated_at":  "2026-03-08T04:19:53.532585+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "6a41eeca-f2e4-4fb3-a42d-7ac0078f8fb7",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           124.62890625,
+                                           20.32470703125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-08T05:19:15.533404+00:00",
+        "updated_at":  "2026-03-08T05:19:15.533404+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "573cb4fa-ef9b-497d-9cf6-830ebf6d4b23",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           66.5771484375,
+                                           -12.83203125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "d2ca084c-c421-4642-9ed9-639eb8880a8d",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -44.208984375,
+                                           -5.51513671875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "6e2d82b1-ac18-4cd8-9340-656b74ed720f",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -117.861328125,
+                                           -49.21875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "c636a0be-ec64-41a2-99ad-d5306eaa79ef",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -63.1494140625,
+                                           -40.18798828125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "d4a57562-f320-46cc-95b2-90edac09a4ee",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           6.0205078125,
+                                           -45.703125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "b6452b01-a5bb-445e-a930-67c17649d4b7",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           51.064453125,
+                                           -75.05859375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "c22466ac-9d1d-408c-97ca-a3f9c1a8d232",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           114.3017578125,
+                                           -43.26416015625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "e8beb23b-ebd0-4b5c-96a2-d3d712674749",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           30.1904296875,
+                                           9.755859375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "c174317f-3e92-49dd-acfb-19f1f614aa34",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -56.513671875,
+                                           26.103515625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "5351e801-0fb0-4bb0-879e-a985c58df7ca",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -123.0029296875,
+                                           34.5849609375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "bf3284e0-dea3-48fe-8127-5d2993f21f06",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -31.1572265625,
+                                           61.0400390625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "003927da-bd0a-4893-b6c6-0362d7b33d77",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           75.8935546875,
+                                           61.67724609375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:09:32.365929+00:00",
+        "updated_at":  "2026-03-09T05:09:32.365929+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "1007ed87-85b0-49de-a128-89e3f20b6c8e",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -135.0439453125,
+                                           -52.66845703125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-09T05:15:40.348197+00:00",
+        "updated_at":  "2026-03-09T05:15:40.348197+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "5442ceba-7eb7-491a-8fe2-af6c48af3b15",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -108.4130859375,
+                                           -55.01953125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "05a2a4f9-4bfc-4eef-bff4-09aa91236e46",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -103.3154296875,
+                                           -39.375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "b0b8c6ca-03f3-4363-9bfb-c085c1f03be1",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -59.501953125,
+                                           -59.78759765625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "7e2e3b68-539b-47b9-8e25-2ca31e06caa4",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -9.5361328125,
+                                           -60.8642578125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "74cf57d3-112d-4550-afd7-39362df8aa45",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           27.0263671875,
+                                           -67.8076171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "2210df10-bf5f-446a-a680-4acc43f65393",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           71.279296875,
+                                           -80.0244140625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "330aeb3f-390b-43b3-8d7e-7a36e24263a1",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           72.6416015625,
+                                           -59.8095703125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "f85b0ce8-740c-456e-a98f-7d7352f4e6ce",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           124.1015625,
+                                           -67.8076171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "aa59fb44-9920-48f3-b26c-24a0842dd90b",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           121.2451171875,
+                                           -50.64697265625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "eb12798f-e404-4447-b358-912a914031ec",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           63.1494140625,
+                                           -36.14501953125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "97832018-6d0a-4295-8144-a9b125c50d28",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           93.8232421875,
+                                           -30.8935546875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "cb925f09-e1d3-4e1b-8a8e-f2eaf09babe8",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           130.4736328125,
+                                           -15.64453125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "57456ad4-dbfb-47f6-8a5f-10497f40f291",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           136.1865234375,
+                                           14.5458984375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "9e1077f0-bf94-4343-b9b1-92e86fdcc792",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           83.3203125,
+                                           17.05078125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "85dc5637-fdfa-42bb-9003-76f5a16f42d7",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           52.2509765625,
+                                           13.6669921875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "569e2a17-8430-4e1e-ba4f-ba16488f2ba6",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           15.4248046875,
+                                           15.205078125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "2b7449bd-9dbe-46af-9bee-7e63cfaf7796",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -13.623046875,
+                                           3.427734375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "84df5882-15b9-4b4a-9323-f4603ff81565",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -57.65625,
+                                           6.43798828125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "3d7b1be3-0a1f-4b39-a2c8-108b96e6fbbe",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -84.814453125,
+                                           -1.6259765625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "579a1202-fdfc-422b-aa11-a79bfb48d931",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -104.677734375,
+                                           -12.06298828125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "87dfa34c-9955-4865-9a07-e7117536f03f",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -134.2529296875,
+                                           28.54248046875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "ed761e51-d836-4ec4-8799-4e02f13a491a",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -112.5,
+                                           46.1865234375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "8b9eb2bf-ecac-4981-8349-aa955c37ca47",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -10.1513671875,
+                                           44.40673828125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "54adbd2f-6aab-45c3-9c1e-8f4a372bee6d",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           18.7646484375,
+                                           69.49951171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "d46ab31b-4221-41c6-bef5-cf492a52f6a4",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           24.3017578125,
+                                           62.7099609375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "4e5c274e-6a16-49fa-84b6-114be98142a9",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           69.873046875,
+                                           44.84619140625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "f1c83738-c659-47bd-bb57-9c20ab08b414",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           92.109375,
+                                           49.658203125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "08c6964c-84d3-4dd6-ab19-de2e2be6cab8",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -116.0595703125,
+                                           -24.3896484375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "5643355a-67cd-4eb9-99ec-a05c02e02f62",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -102.5244140625,
+                                           13.447265625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "173a1c04-310d-48ac-a153-f37d70cddff1",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           4.3505859375,
+                                           -12.06298828125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "d496b9ff-54ad-44d6-b256-a9184edd7d5a",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           22.412109375,
+                                           -19.7314453125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "8b5ad654-3b12-4854-be02-b9241497884a",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -10.9423828125,
+                                           -21.533203125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "c9921aae-f12a-44f8-9b0d-d529f5f54a61",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -37.1337890625,
+                                           -14.65576171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "2f16ccd0-6d14-4f72-9454-39c86dc453fc",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -64.072265625,
+                                           -33.1787109375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:11:34.496617+00:00",
+        "updated_at":  "2026-03-10T14:11:34.496617+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "9bbaf30d-bb3e-416a-abfc-3a8e12739982",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -139.130859375,
+                                           -54.1845703125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "a252d54e-2995-4ce0-a944-2d020d1198e3",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -105.556640625,
+                                           -55.43701171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "67c2cbc0-5d16-49a6-9533-054379536663",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -103.3154296875,
+                                           -45.52734375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "8e1851fa-3b0c-4a38-a998-bcd93ce3decc",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -71.3671875,
+                                           -58.4912109375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "7c6a45b5-091b-40ea-8b44-3bf5c59d1061",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -50.537109375,
+                                           -62.1826171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "00b29c06-367b-4e44-b6d7-3290763f2fb4",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -20.654296875,
+                                           -64.35791015625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "d63e148e-e062-4df3-94ef-3b95c0219796",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -21.884765625,
+                                           -53.9208984375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "d9099b7d-f29f-4af8-81cb-d17515930c13",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -30.05859375,
+                                           -34.21142578125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "a126f98e-5c8f-4656-8da7-2e69de26d61c",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -57.65625,
+                                           -21.46728515625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "6568f6d4-98ff-417d-b58a-70810379c4c8",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -108.720703125,
+                                           -14.1064453125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "afed2401-cefd-4aeb-a123-c5081a7a8dce",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -132.0556640625,
+                                           -16.14990234375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "6b5f0d1a-3bff-4f6c-9e50-d454106ba283",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -132.2314453125,
+                                           -6.61376953125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "eb5974c2-2639-4d69-8500-8963db8bcee3",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -138.427734375,
+                                           22.8076171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "81b408c1-0316-4b8f-95da-1720ddfba675",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -123.22265625,
+                                           38.6279296875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "a77fe8e8-11ad-4a30-b8a7-cfd8e845ec88",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -92.7685546875,
+                                           38.16650390625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "528196d9-7db8-40e2-9a6b-a602f44f4adf",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -88.505859375,
+                                           29.53125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "1b79e154-1397-4807-8418-af0a47254d66",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -60.732421875,
+                                           40.2099609375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "4c46bd28-56b5-4876-a59c-d59717253ed3",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -52.1630859375,
+                                           33.8818359375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "0375397f-f19a-4da2-b715-97eb5f46bdf8",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -37.3974609375,
+                                           63.30322265625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "103899f5-c703-41d6-bd0d-a6c0b4f635e3",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -19.51171875,
+                                           54.99755859375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "e982fee8-0f55-45c4-aaec-6c97c10177da",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           9.931640625,
+                                           58.68896484375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "314c15dc-43fa-4da6-980d-f9b3d6d56326",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           5.888671875,
+                                           68.40087890625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "907b6548-1fd5-4d11-85a1-113bc17be341",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           42.4951171875,
+                                           58.623046875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "06e2f953-636b-4b72-85b7-928652ff99c5",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           58.88671875,
+                                           61.58935546875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "5d255cfe-b084-477c-ade4-0da4445e086e",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           67.8515625,
+                                           51.52587890625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "3ad79d7e-ab59-48dc-a532-0dd10cb783f6",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           78.0029296875,
+                                           49.8779296875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "f3143b0c-ffeb-4915-aa59-a8ea7fc8ef24",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           126.38671875,
+                                           23.57666015625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "de8dcc8e-ebd5-4fbb-9910-d2432b1076d1",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           134.6044921875,
+                                           17.4462890625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "a577404a-faca-4c4b-8b4a-b3700a14a80e",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           160.927734375,
+                                           13.447265625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "f53a596f-13dd-414f-87cf-5fd51334baae",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           155.91796875,
+                                           1.34033203125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "72142478-1ce4-49a0-a2f6-06b5ce7e9d6b",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           127.08984375,
+                                           3.44970703125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "49a7d65c-70b0-4dc7-a51b-6b3ca3ebc613",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           131.1767578125,
+                                           -27.333984375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "b45d61c9-0ab1-4adb-8ab7-4587aed53199",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           127.265625,
+                                           -39.26513671875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "d577ae88-e7e5-4f9c-862d-629a64a769fa",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           131.0009765625,
+                                           -47.65869140625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "bbb4a39f-27c0-4619-a9c8-7d6cd103e6f5",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           107.578125,
+                                           -50.6689453125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "c92c541a-82f6-43af-b091-4f508ecdb1ee",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           117.2021484375,
+                                           -59.1943359375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "0f7a0398-37e4-46c9-8fc9-0b7fbaa6b5c0",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           103.3154296875,
+                                           -78.486328125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "57a1c484-1be6-4200-8e97-b4539b2c8e46",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           64.6435546875,
+                                           -79.2333984375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-10T14:36:51.54509+00:00",
+        "updated_at":  "2026-03-10T14:36:51.54509+00:00",
+        "marker_type":  {
+                            "id":  "69c92f68-dc68-4411-a505-8bf8a9976f5b",
+                            "name":  "滑翔机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772863320624-sk6dp.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-07T06:02:06.175359+00:00",
+                            "sort_order":  2
+                        }
+    },
+    {
+        "id":  "691e7f24-688c-46bf-93d7-529a1e9cec2b",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -113.203125,
+                                           -10.12939453125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-03-17T05:05:13.915757+00:00",
+        "updated_at":  "2026-03-17T05:05:13.915757+00:00",
+        "marker_type":  {
+                            "id":  "96da08bc-4730-4472-bb80-1101b4fbcd8b",
+                            "name":  "密室",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510838983-211uok.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T03:00:41.490659+00:00",
+                            "sort_order":  0
+                        }
+    },
+    {
+        "id":  "4f722e38-d296-44f2-a0ae-2ffdd4c072b3",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -136.142578125,
+                                           10.3271484375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-11-02T06:14:12.015644+00:00",
+        "updated_at":  "2026-11-02T06:14:12.015644+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "8c37f6c8-4e80-4514-abb1-40560b179cda",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -131.17675781248929,
+                                           -58.8208007811211
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-11-02T06:19:12.201438+00:00",
+        "updated_at":  "2026-11-02T06:19:12.201438+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "f80ae72e-342b-45a3-a7ba-dbcd6d1ed53d",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -47.3291015625,
+                                           -59.43603515625
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-11-02T06:20:22.602675+00:00",
+        "updated_at":  "2026-11-02T06:20:22.602675+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "fc764592-f7a7-4f80-9ec8-7b2a76a2ff0a",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           110.830078125,
+                                           4.81201171875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-11-02T06:21:58.02526+00:00",
+        "updated_at":  "2026-11-02T06:21:58.02526+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "1b1a6dfa-7fe9-41aa-90db-428331b6b884",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           20.91796875,
+                                           57.89794921875
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-11-02T06:23:28.565725+00:00",
+        "updated_at":  "2026-11-02T06:23:28.565725+00:00",
+        "marker_type":  {
+                            "id":  "7c335b2e-063b-4c38-82f6-69a7e98d54b4",
+                            "name":  "载具",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1772510979805-spl3as.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-03-03T04:09:45.330935+00:00",
+                            "sort_order":  1
+                        }
+    },
+    {
+        "id":  "fbe46222-562d-4dcb-a839-309c51ab8d10",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "90a09034-d8fa-4009-b88f-e42798e6aac7",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -113.115234375,
+                                           -41.396484375
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-11-02T12:55:58.742048+00:00",
+        "updated_at":  "2026-11-02T12:55:58.742048+00:00",
+        "marker_type":  {
+                            "id":  "90a09034-d8fa-4009-b88f-e42798e6aac7",
+                            "name":  "贩售机",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1793622559445-6x48yv.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-11-02T12:29:36.226223+00:00",
+                            "sort_order":  10
+                        }
+    },
+    {
+        "id":  "f711d26f-c7c3-46d7-978d-1f4016770a93",
+        "map_id":  "d2afb76f-eb24-4533-b09e-7d388ebf4cf8",
+        "type_id":  "1f09716a-6bf0-4a35-94c4-316d661cb473",
+        "latlng":  {
+                       "type":  "Point",
+                       "crs":  {
+                                   "type":  "name",
+                                   "properties":  {
+                                                      "name":  "EPSG:4326"
+                                                  }
+                               },
+                       "coordinates":  [
+                                           -105.9521484375,
+                                           -38.3642578125
+                                       ]
+                   },
+        "title":  null,
+        "description":  null,
+        "created_at":  "2026-11-02T12:55:58.742048+00:00",
+        "updated_at":  "2026-11-02T12:55:58.742048+00:00",
+        "marker_type":  {
+                            "id":  "1f09716a-6bf0-4a35-94c4-316d661cb473",
+                            "name":  "船",
+                            "icon_url":  "https://r2.pubgmaptile.top/marker-icons/1793606498944-kage0j.svg",
+                            "is_active":  true,
+                            "created_at":  "2026-11-02T08:01:52.296398+00:00",
+                            "sort_order":  8
+                        }
+    }
+]
