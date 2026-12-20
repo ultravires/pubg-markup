@@ -149,4 +149,5 @@ config.json              # 运行配置
 
 ## 许可
 
-代码以 MIT 许可发布；点位与底图数据版权归原来源，仅供个人学习使用。
+代码以 [MIT](LICENSE) 许可发布；`assets/maps/`、`assets/maps.json` 与 `data/raw/` 中的点位和底图
+数据版权归原来源，不在 MIT 许可范围内，仅供个人学习使用。
