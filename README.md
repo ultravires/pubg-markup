@@ -7,12 +7,14 @@
 
 - `Home` 显示，`End` 隐藏
 - `PgUp` / `PgDn` 循环切换地图（只在悬浮层显示时注册，隐藏后释放按键）
-- 屏幕左上角显示地图中文名、英文名、图例数量、当前序号
+- 屏幕左上角显示地图中文名、英文名、图例数量、当前序号；图例只列该地图实际有的类别
 - 6 张地图：艾伦格、米拉玛、泰戈、维寒迪、荣都、帝斯顿
-- 固定载具 / 车库：方向盘图标（青色，filled）
-- 密室 / 安全门：钥匙图标（金色，filled）
+- 固刷载具 1：方向盘图标（青色，filled）
+- 固刷载具 2：方向盘图标（紫色，filled）
+- 车库：带门的房子图标（绿色，filled）
+- 密室：钥匙图标（金色，filled）
 - 图标带深色描边；文字使用 1px 八方向描边
-- 每张地图自带底图（2048px 拼接图），按屏幕高度等比缩放并水平居中
+- 每张地图自带 2048px 底图，按屏幕高度等比缩放并水平居中
 - exe 与窗口图标（构建时由 `assets/icon.ico` 嵌入）
 
 ## 快捷键
@@ -49,7 +51,7 @@ target\release\pubg-markup.exe --show --map erangel
 
 图标：`build.rs` 会调用 Windows SDK 的 `rc.exe`，把 `assets/icon.ico` 编进 exe（会通过注册表
 `KitsRoot10` 定位 SDK，因此 SDK 装在非 C 盘也可以）。若找不到 `rc.exe`（例如非 MSVC 工具链），
-构建照常成功，只是没有 exe 图标。图标可用 `python -I tools/make_icon.py` 重新生成。
+构建照常成功，只是没有 exe 图标。
 
 日志：`%TEMP%\pubg-markup.log`，包含实际读取到的屏幕分辨率、窗口 DPI、每张地图的解码/缩放耗时；
 超过 1MB 时在下次启动清空。
@@ -89,65 +91,32 @@ target\release\pubg-markup.exe --show --map erangel
 外部程序在不读取游戏状态的前提下无法精确对齐；`show_background=false` 只会去掉底图，
 点位仍按同一个正方形区域排布。
 
-## 数据
-
-- 点位来源：pubgmap.top 快照（2026-03），经 Gitee `digtip/notes` 的
-  `VibeCoding/pubg-secret-room-atlas` 获取；底图瓦片来自 `tile.nooblog.top`。
-- 已提取 6 张地图共 320 个点位：
-
-  | 地图 | 合计 | 固定载具 | 密室/安全门 |
-  | --- | ---: | ---: | ---: |
-  | 艾伦格 | 55 | 40 | 15 |
-  | 米拉玛 | 53 | 38 | 15 |
-  | 泰戈 | 59 | 44 | 15 |
-  | 维寒迪 | 50 | 40 | 10 |
-  | 荣都 | 35 | 20 | 15 |
-  | 帝斯顿 | 68 | 33 | 35（安全门） |
-
-- 坐标归一化：`u = lng / 360 + 0.5`，`v = lat / 180 + 0.5`（北在上）。
-- 原始快照在 `data/raw/`；重建脚本 `tools/build_assets.py`（需要 Python 3 + Pillow，并联网下载底图）：
-  `python -I tools/build_assets.py`。只更新点位数据可用
-  `python -I tools/build_assets.py --data-only`。
-- 数据为第三方整理，可能过期或缺失；未包含 Sanhok、Karakin 等来源中没有的地图。请以游戏内为准。
-
 ## 性能与内存
 
-以下为按实现推算的值（2560×1440；改动后未在本机实测）：
+以下为 2560×1440、Windows 缩放 125% 下的实测/推算值：
 
-- 首次显示：约 200–300ms（JPEG 解码 ~45ms + Lanczos3 缩放 ~120ms + 缓存编码 ~60ms + 绘制/上传 ~20ms）
-- 首次切换到某张地图：约 200–300ms（该地图首次解码 + 缩放 + 编码）
+- 首次显示：约 250–400ms（JPEG 解码 + Lanczos3 缩放 + 缓存编码 + 绘制/上传；
+  底图约 1.0–1.5MB/张）
+  实测艾伦格：decode 49ms + resize 213ms + encode 42ms，render 合计 328ms，缓存 716KB
+- 首次切换到某张地图：约 250–400ms（该地图首次解码 + 缩放 + 编码）
 - 已缓存地图之间切换：约 20–40ms（解码缩放后的 JPEG 缓存 + 绘制/上传）
 - 显示后没有持续渲染；只有每 1 秒一次重申 topmost，空闲 CPU 接近 0
 - 内存：
   - 底图：不再常驻 6 张 1440×1440 RGBA（约 50MB），改为缩放到目标尺寸后的 JPEG 缓存，
     6 张合计约 3–5MB
-  - 文字：启动时把 6 个信息面板预渲染成 340×236 小图（合计约 2MB），随后释放 fontdue 的
-    CJK 字体几何（通常几十 MB）
+  - 文字：启动时把 6 个信息面板预渲染成 340×180～304 的小图（高度按图例行数 2～4 行变化，
+    合计约 2MB），随后释放 fontdue 的 CJK 字体几何（通常几十 MB）
   - 全屏画布与 DIB：仅在显示时存在；按 `End` 隐藏后立即释放
   - 显示时约 40–50MB，隐藏时约 5–10MB
-
-## 文件结构
-
-```text
-build.rs                 # 把 assets/icon.ico 编进 exe
-src/main.rs              # 悬浮层、热键、绘制
-assets/icon.ico          # 程序图标
-assets/maps.json         # 归一化点位
-assets/maps/*.jpg        # 6 张 2048px 底图
-data/raw/*.json          # 原始点位快照
-tools/build_assets.py    # 数据 / 底图生成
-tools/make_icon.py       # 生成 assets/icon.ico
-config.json              # 运行配置
-```
 
 ## 注意
 
 - 不注入、不读内存、不抓鼠标；但第三方悬浮层仍可能违反游戏或平台规则，使用风险自负。
   本项目与 PUBG / Krafton 无关。
-- 点位和底图版权归原数据 / 地图来源；仅供个人学习使用，请勿商用或再分发游戏素材。
+- 点位的可用性随游戏版本变化；若游戏改图后点位有偏移，请以游戏内为准。
 - 目前只在单显示器 2560×1440 下测试。多显示器或不同 DPI 下若位置异常，可查看日志反馈。
 
 ## 许可
 
-代码以 [MIT](LICENSE) 许可发布；`assets/maps/`、`assets/maps.json` 与 `data/raw/` 中的点位和底图
-数据版权归原来源，不在 MIT 许可范围内，仅供个人学习使用。
+代码以 [MIT](LICENSE) 许可发布。点位与地图素材的版权归各自权利人所有，不在 MIT 许可范围内，
+仅供个人学习使用，请勿商用。

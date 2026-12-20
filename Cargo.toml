@@ -1,6 +1,6 @@
 [package]
 name = "pubg-markup"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 description = "Click-through PUBG map marker overlay"
 license = "MIT"

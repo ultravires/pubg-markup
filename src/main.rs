@@ -49,7 +49,13 @@ const IDI_APP: usize = 1;
 const PANEL_X: f32 = 28.0;
 const PANEL_Y: f32 = 28.0;
 const PANEL_W: f32 = 340.0;
-const PANEL_H: f32 = 236.0;
+const LEGEND_ROW_H: f32 = 34.0;
+
+/// Panel height for `rows` legend rows: header, one row per marker kind,
+/// then the hotkey hint.
+fn panel_height(rows: usize) -> f32 {
+    LEGEND_ROW_H * rows as f32 + 168.0
+}
 
 /// JPEG quality for the cached, pre-scaled map backgrounds.
 const BG_CACHE_QUALITY: u8 = 90;
@@ -79,9 +85,7 @@ fn embedded_map(name: &str) -> Option<&'static [u8]> {
 // ---------------------------------------------------------------------------
 
 #[derive(Deserialize)]
-#[allow(dead_code)]
 struct MapData {
-    source: String,
     maps: Vec<MapDef>,
 }
 
@@ -535,7 +539,9 @@ impl App {
             let paint = PixmapPaint::default();
             for point in &self.maps[idx].points {
                 let icon = match point.kind.as_str() {
-                    "vehicle" => &icons.vehicle,
+                    "vehicle1" => &icons.vehicle1,
+                    "vehicle2" => &icons.vehicle2,
+                    "garage" => &icons.garage,
                     "secret" => &icons.secret,
                     _ => continue,
                 };
@@ -739,12 +745,20 @@ fn fill_pixmap_from_rgb(rgb: &[u8], pixmap: &mut Pixmap) {
     }
 }
 
-fn vehicle_color() -> Color {
+fn vehicle1_color() -> Color {
     rgba(79, 195, 247, 255)
+}
+
+fn vehicle2_color() -> Color {
+    rgba(197, 134, 255, 255)
 }
 
 fn secret_color() -> Color {
     rgba(255, 196, 60, 255)
+}
+
+fn garage_color() -> Color {
+    rgba(126, 217, 87, 255)
 }
 
 fn outline_color() -> Color {
@@ -854,6 +868,50 @@ fn draw_vehicle(pix: &mut Pixmap, cx: f32, cy: f32, r: f32, fill: Color) {
     fill_circle(pix, cx, cy, r * 0.21, fill);
 }
 
+/// Garage marker: a small house with a wide door.
+fn draw_garage(pix: &mut Pixmap, cx: f32, cy: f32, r: f32, fill: Color) {
+    if r <= 0.0 {
+        return;
+    }
+    let dark = outline_color();
+    fill_circle(pix, cx + 0.6, cy + 0.9, r * 1.3, rgba(0, 0, 0, 42));
+
+    let top = cy - r * 0.28;
+    let bottom = cy + r * 0.98;
+    let half = r * 0.84;
+    let apex = cy - r * 1.02;
+    let eave = top + r * 0.04;
+
+    // Roof: thick dark outline with a lighter core.
+    stroke_line(pix, cx - half - r * 0.16, eave, cx, apex, dark, r * 0.42);
+    stroke_line(pix, cx, apex, cx + half + r * 0.16, eave, dark, r * 0.42);
+    stroke_line(pix, cx - half - r * 0.16, eave, cx, apex, fill, r * 0.20);
+    stroke_line(pix, cx, apex, cx + half + r * 0.16, eave, fill, r * 0.20);
+
+    // Body.
+    fill_rect(pix, cx - half, top, half * 2.0, bottom - top, dark);
+    fill_rect(
+        pix,
+        cx - half + 1.5,
+        top + 1.5,
+        half * 2.0 - 3.0,
+        bottom - top - 3.0,
+        fill,
+    );
+
+    // Garage door opening.
+    let door_w = r * 0.60;
+    let door_top = cy + r * 0.24;
+    fill_rect(
+        pix,
+        cx - door_w,
+        door_top,
+        door_w * 2.0,
+        bottom - door_top - 1.5,
+        dark,
+    );
+}
+
 fn draw_key(pix: &mut Pixmap, cx: f32, cy: f32, r: f32, fill: Color) {
     if r <= 0.0 {
         return;
@@ -910,7 +968,9 @@ fn draw_key(pix: &mut Pixmap, cx: f32, cy: f32, r: f32, fill: Color) {
 /// `draw_pixmap` instead of rebuilding vector paths for every point.
 struct IconSet {
     pad: f32,
-    vehicle: Pixmap,
+    vehicle1: Pixmap,
+    vehicle2: Pixmap,
+    garage: Pixmap,
     secret: Pixmap,
 }
 
@@ -919,13 +979,19 @@ impl IconSet {
         let radius = 13.0 * scale;
         let pad = (radius * 1.3 + 3.0).ceil();
         let size = (pad * 2.0).ceil() as u32;
-        let mut vehicle = Pixmap::new(size, size)?;
-        draw_vehicle(&mut vehicle, pad, pad, radius, vehicle_color());
+        let mut vehicle1 = Pixmap::new(size, size)?;
+        draw_vehicle(&mut vehicle1, pad, pad, radius, vehicle1_color());
+        let mut vehicle2 = Pixmap::new(size, size)?;
+        draw_vehicle(&mut vehicle2, pad, pad, radius, vehicle2_color());
+        let mut garage = Pixmap::new(size, size)?;
+        draw_garage(&mut garage, pad, pad, radius, garage_color());
         let mut secret = Pixmap::new(size, size)?;
         draw_key(&mut secret, pad, pad, radius, secret_color());
         Some(Self {
             pad,
-            vehicle,
+            vehicle1,
+            vehicle2,
+            garage,
             secret,
         })
     }
@@ -1042,7 +1108,7 @@ fn draw_panel(
     let x = 0.0f32;
     let y = 0.0f32;
     let w = PANEL_W;
-    let h = PANEL_H;
+    let h = panel_height(map.legend.len());
 
     fill_rect(pix, x, y, w, h, rgba(0, 0, 0, 205));
     fill_rect(pix, x, y, 4.0, h, rgba(255, 196, 60, 230));
@@ -1092,7 +1158,9 @@ fn draw_panel(
     for item in &map.legend {
         let cy = baseline - 8.0;
         match item.kind.as_str() {
-            "vehicle" => draw_vehicle(pix, tx + 12.0, cy, 10.5 * scale, vehicle_color()),
+            "vehicle1" => draw_vehicle(pix, tx + 12.0, cy, 10.5 * scale, vehicle1_color()),
+            "vehicle2" => draw_vehicle(pix, tx + 12.0, cy, 10.5 * scale, vehicle2_color()),
+            "garage" => draw_garage(pix, tx + 12.0, cy, 10.5 * scale, garage_color()),
             "secret" => draw_key(pix, tx + 12.0, cy, 10.5 * scale, secret_color()),
             _ => {}
         }
@@ -1129,7 +1197,7 @@ fn prerender_panels(font: &Font, maps: &[MapDef], scale: f32) -> Vec<Pixmap> {
     maps.iter()
         .enumerate()
         .map(|(index, map)| {
-            let mut panel = Pixmap::new(PANEL_W as u32, PANEL_H as u32)
+            let mut panel = Pixmap::new(PANEL_W as u32, panel_height(map.legend.len()) as u32)
                 .expect("panel pixmap allocation failed");
             draw_panel(&mut panel, font, map, index, maps.len(), scale);
             panel
