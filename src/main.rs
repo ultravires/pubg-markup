@@ -4,7 +4,7 @@
 //!
 //! A borderless, click-through, always-on-top layered window. It does not read
 //! the game's memory, inject into the game, capture the mouse, or take focus.
-//! Home shows the map, End hides it, PgUp/PgDn switch maps.
+//! Home toggles the map, End hides it, PgUp/PgDn switch maps.
 
 use std::cell::RefCell;
 use std::ffi::c_void;
@@ -13,6 +13,7 @@ use std::io::Write;
 use std::mem;
 use std::path::PathBuf;
 use std::ptr;
+use std::sync::atomic::{AtomicBool, AtomicPtr, AtomicU32, Ordering};
 use std::time::{Instant, SystemTime, UNIX_EPOCH};
 
 use fontdue::{Font, FontSettings, Metrics};
@@ -36,12 +37,24 @@ use windows_sys::Win32::UI::WindowsAndMessaging::*;
 
 const MAPS_JSON: &[u8] = include_bytes!("../assets/maps.json");
 
-const ID_SHOW: i32 = 1;
+const ID_TOGGLE: i32 = 1;
 const ID_HIDE: i32 = 2;
 const ID_PREV: i32 = 3;
 const ID_NEXT: i32 = 4;
 const ID_EXIT: i32 = 5;
 const TIMER_ID: usize = 1;
+
+const KEYBIT_HOME: u32 = 1 << 0;
+const KEYBIT_END: u32 = 1 << 1;
+const KEYBIT_PRIOR: u32 = 1 << 2;
+const KEYBIT_NEXT: u32 = 1 << 3;
+
+static HOOK_HWND: AtomicPtr<c_void> = AtomicPtr::new(ptr::null_mut());
+static HOOK_HANDLE: AtomicPtr<c_void> = AtomicPtr::new(ptr::null_mut());
+static HOOK_ACTIVE: AtomicBool = AtomicBool::new(false);
+static PAGE_KEYS: AtomicBool = AtomicBool::new(false);
+static KEYS_DOWN: AtomicU32 = AtomicU32::new(0);
+static KEYS_GRABBED: AtomicU32 = AtomicU32::new(0);
 
 /// Resource id of the embedded exe icon (see build.rs / assets/icon.ico).
 const IDI_APP: usize = 1;
@@ -247,9 +260,15 @@ impl App {
     }
 
     fn register_global_hotkeys(&self) {
+        HOOK_HWND.store(self.hwnd, Ordering::SeqCst);
+        if install_keyboard_hook() {
+            log_line("keyboard hook installed");
+            return;
+        }
+        log_line("keyboard hook failed; falling back to RegisterHotKey");
         let mut failed = Vec::new();
         unsafe {
-            if RegisterHotKey(self.hwnd, ID_SHOW, MOD_NOREPEAT, VK_HOME as u32) == 0 {
+            if RegisterHotKey(self.hwnd, ID_TOGGLE, MOD_NOREPEAT, VK_HOME as u32) == 0 {
                 failed.push("Home");
             }
             if RegisterHotKey(self.hwnd, ID_HIDE, MOD_NOREPEAT, VK_END as u32) == 0 {
@@ -269,16 +288,19 @@ impl App {
         if on == self.page_keys {
             return;
         }
-        unsafe {
-            if on {
-                let a = RegisterHotKey(self.hwnd, ID_PREV, MOD_NOREPEAT, VK_PRIOR as u32);
-                let b = RegisterHotKey(self.hwnd, ID_NEXT, MOD_NOREPEAT, VK_NEXT as u32);
-                if a == 0 || b == 0 {
-                    log_line("PgUp/PgDn registration failed");
+        PAGE_KEYS.store(on, Ordering::SeqCst);
+        if !HOOK_ACTIVE.load(Ordering::SeqCst) {
+            unsafe {
+                if on {
+                    let a = RegisterHotKey(self.hwnd, ID_PREV, MOD_NOREPEAT, VK_PRIOR as u32);
+                    let b = RegisterHotKey(self.hwnd, ID_NEXT, MOD_NOREPEAT, VK_NEXT as u32);
+                    if a == 0 || b == 0 {
+                        log_line("PgUp/PgDn registration failed");
+                    }
+                } else {
+                    UnregisterHotKey(self.hwnd, ID_PREV);
+                    UnregisterHotKey(self.hwnd, ID_NEXT);
                 }
-            } else {
-                UnregisterHotKey(self.hwnd, ID_PREV);
-                UnregisterHotKey(self.hwnd, ID_NEXT);
             }
         }
         self.page_keys = on;
@@ -286,7 +308,13 @@ impl App {
 
     fn on_hotkey(&mut self, id: i32) {
         match id {
-            ID_SHOW => self.show(),
+            ID_TOGGLE => {
+                if self.visible {
+                    self.hide();
+                } else {
+                    self.show();
+                }
+            }
             ID_HIDE => self.hide(),
             ID_PREV => self.switch_map(-1),
             ID_NEXT => self.switch_map(1),
@@ -1179,7 +1207,7 @@ fn draw_panel(
         baseline += 34.0;
     }
 
-    let hint = format!("PgUp / PgDn 切换 · End 隐藏   {}/{}", index + 1, total);
+    let hint = format!("PgUp / PgDn 切换 · Home 显隐   {}/{}", index + 1, total);
     draw_text(
         pix,
         font,
@@ -1246,6 +1274,98 @@ fn init_log() {
     }
 }
 
+fn hotkey_from_event(vk: u32, ctrl_down: bool, page_keys: bool) -> Option<i32> {
+    match vk {
+        x if x == VK_HOME as u32 => Some(ID_TOGGLE),
+        x if x == VK_END as u32 => Some(if ctrl_down { ID_EXIT } else { ID_HIDE }),
+        x if x == VK_PRIOR as u32 && page_keys => Some(ID_PREV),
+        x if x == VK_NEXT as u32 && page_keys => Some(ID_NEXT),
+        _ => None,
+    }
+}
+
+fn watched_key_bit(vk: u32) -> Option<u32> {
+    Some(match vk {
+        x if x == VK_HOME as u32 => KEYBIT_HOME,
+        x if x == VK_END as u32 => KEYBIT_END,
+        x if x == VK_PRIOR as u32 => KEYBIT_PRIOR,
+        x if x == VK_NEXT as u32 => KEYBIT_NEXT,
+        _ => return None,
+    })
+}
+
+fn ctrl_is_down() -> bool {
+    unsafe { GetAsyncKeyState(VK_CONTROL as i32) as u16 & 0x8000 != 0 }
+}
+
+fn install_keyboard_hook() -> bool {
+    unsafe {
+        let hmod = GetModuleHandleW(ptr::null());
+        let hook = SetWindowsHookExW(WH_KEYBOARD_LL, Some(keyboard_ll_hook), hmod, 0);
+        if hook.is_null() {
+            log_line(&format!(
+                "SetWindowsHookExW failed: {}",
+                std::io::Error::last_os_error()
+            ));
+            return false;
+        }
+        HOOK_HANDLE.store(hook, Ordering::SeqCst);
+        HOOK_ACTIVE.store(true, Ordering::SeqCst);
+        true
+    }
+}
+
+fn uninstall_keyboard_hook() {
+    let hook = HOOK_HANDLE.swap(ptr::null_mut(), Ordering::SeqCst);
+    HOOK_ACTIVE.store(false, Ordering::SeqCst);
+    if !hook.is_null() {
+        unsafe {
+            UnhookWindowsHookEx(hook);
+        }
+    }
+}
+
+unsafe extern "system" fn keyboard_ll_hook(
+    code: i32,
+    wparam: WPARAM,
+    lparam: LPARAM,
+) -> LRESULT {
+    if code == HC_ACTION as i32 && lparam != 0 {
+        let info = unsafe { &*(lparam as *const KBDLLHOOKSTRUCT) };
+        if let Some(bit) = watched_key_bit(info.vkCode) {
+            let down = wparam == WM_KEYDOWN as usize || wparam == WM_SYSKEYDOWN as usize;
+            let up = wparam == WM_KEYUP as usize || wparam == WM_SYSKEYUP as usize;
+            if down {
+                let was_down = KEYS_DOWN.fetch_or(bit, Ordering::SeqCst) & bit != 0;
+                if was_down {
+                    if KEYS_GRABBED.load(Ordering::SeqCst) & bit != 0 {
+                        return 1;
+                    }
+                } else {
+                    let page_keys = PAGE_KEYS.load(Ordering::SeqCst);
+                    if let Some(id) = hotkey_from_event(info.vkCode, ctrl_is_down(), page_keys) {
+                        KEYS_GRABBED.fetch_or(bit, Ordering::SeqCst);
+                        let hwnd = HOOK_HWND.load(Ordering::SeqCst);
+                        if !hwnd.is_null() {
+                            unsafe {
+                                PostMessageW(hwnd, WM_HOTKEY, id as WPARAM, 0);
+                            }
+                        }
+                        return 1;
+                    }
+                }
+            } else if up {
+                KEYS_DOWN.fetch_and(!bit, Ordering::SeqCst);
+                let grabbed = KEYS_GRABBED.fetch_and(!bit, Ordering::SeqCst) & bit != 0;
+                if grabbed {
+                    return 1;
+                }
+            }
+        }
+    }
+    unsafe { CallNextHookEx(ptr::null_mut(), code, wparam, lparam) }
+}
+
 unsafe extern "system" fn wndproc(
     hwnd: HWND,
     msg: u32,
@@ -1280,6 +1400,7 @@ unsafe extern "system" fn wndproc(
             return 0;
         }
         WM_DESTROY => {
+            uninstall_keyboard_hook();
             PostQuitMessage(0);
             return 0;
         }
@@ -1435,6 +1556,7 @@ fn run() -> Result<(), String> {
             DispatchMessageW(&msg);
         }
     }
+    uninstall_keyboard_hook();
     Ok(())
 }
 
@@ -1446,5 +1568,47 @@ fn main() {
     if let Err(e) = run() {
         log_line(&format!("fatal: {e}"));
         show_error(&format!("启动失败：\n{e}"));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn home_always_toggles_even_when_ctrl_is_held() {
+        assert_eq!(
+            hotkey_from_event(VK_HOME as u32, false, false),
+            Some(ID_TOGGLE)
+        );
+        assert_eq!(
+            hotkey_from_event(VK_HOME as u32, true, true),
+            Some(ID_TOGGLE)
+        );
+    }
+
+    #[test]
+    fn end_hides_unless_ctrl_is_held() {
+        assert_eq!(
+            hotkey_from_event(VK_END as u32, false, false),
+            Some(ID_HIDE)
+        );
+        assert_eq!(hotkey_from_event(VK_END as u32, true, false), Some(ID_EXIT));
+    }
+
+    #[test]
+    fn page_keys_only_fire_while_overlay_is_visible() {
+        assert_eq!(hotkey_from_event(VK_PRIOR as u32, false, false), None);
+        assert_eq!(hotkey_from_event(VK_NEXT as u32, false, true), Some(ID_NEXT));
+        assert_eq!(
+            hotkey_from_event(VK_PRIOR as u32, true, true),
+            Some(ID_PREV)
+        );
+    }
+
+    #[test]
+    fn unrelated_keys_are_ignored() {
+        assert_eq!(hotkey_from_event(VK_SHIFT as u32, false, true), None);
+        assert_eq!(hotkey_from_event(b'W' as u32, false, true), None);
     }
 }
